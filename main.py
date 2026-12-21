@@ -4,8 +4,9 @@
 import os
 
 LINE = (
-    "I did get up at seven, in a dream so detailed I showered, "
-    "answered emails, and only woke when dream-me hit snooze."
+    "My alarm went off, but I dreamed I got up, showered, answered "
+    "emails, and made coffee \u2014 so I stayed in bed, trusting "
+    "dream-me had it covered."
 )
 
 
